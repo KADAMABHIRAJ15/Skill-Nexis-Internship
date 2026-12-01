@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "description": "Learn the fundamentals of React and build your first application.",
+    "category": "React",
+    "author": "John",
+    "date": "2026-11-20",
+    "image": "https://picsum.photos/seed/react/600/400"
+  },
+  {
+    "id": 2,
+    "title": "JavaScript for Beginners",
+    "description": "Understand variables, functions, arrays and objects in JavaScript.",
+    "category": "JavaScript",
+    "author": "Alex",
+    "date": "2026-11-21",
+    "image": "https://picsum.photos/seed/javascript/600/400"
+  },
+  {
+    "id": 3,
+    "title": "Understanding Node.js",
+    "description": "Learn how to build backend applications using Node.js.",
+    "category": "Node.js",
+    "author": "David",
+    "date": "2026-11-22",
+    "image": "https://picsum.photos/seed/node/600/400"
+  },
+  {
+    "id": 4,
+    "title": "React Hooks Explained",
+    "description": "Learn useState and useEffect with practical examples.",
+    "category": "React",
+    "author": "John",
+    "date": "2026-11-23",
+    "image": "https://picsum.photos/seed/hooks/600/400"
+  },
+  {
+    "id": 5,
+    "title": "CSS Flexbox Guide",
+    "description": "Create responsive layouts using CSS Flexbox.",
+    "category": "CSS",
+    "author": "Sarah",
+    "date": "2026-11-24",
+    "image": "https://picsum.photos/seed/css/600/400"
+  },
+  {
+    "id": 6,
+    "title": "MongoDB Basics",
+    "description": "Understand NoSQL databases and MongoDB fundamentals.",
+    "category": "MongoDB",
+    "author": "David",
+    "date": "2026-11-25",
+    "image": "https://picsum.photos/seed/mongo/600/400"
+  },
+  {
+    "id": 7,
+    "title": "React Props and State",
+    "description": "Understand how components communicate using props and state.",
+    "category": "React",
+    "author": "Alex",
+    "date": "2026-11-26",
+    "image": "https://picsum.photos/seed/props/600/400"
+  },
+  {
+    "id": 8,
+    "title": "JavaScript Array Methods",
+    "description": "Explore map, filter, reduce and other useful array methods.",
+    "category": "JavaScript",
+    "author": "Sarah",
+    "date": "2026-11-27",
+    "image": "https://picsum.photos/seed/array/600/400"
+  }
+]
